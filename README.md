@@ -28,7 +28,7 @@ The graphical user interface overlays telemetry data directly onto the video fee
 
 ## Project Structure
 
-\`\`\`text
+```text
 stay_focus/
 ├── .venv/                  # Python virtual environment
 ├── image/                  # Documentation assets
@@ -40,7 +40,7 @@ stay_focus/
 ├── main.py                 # Core application logic
 ├── README.md               # System documentation
 └── requirements.txt        # Dependency list
-\`\`\`
+```
 
 ---
 
@@ -54,13 +54,13 @@ stay_focus/
 ### Setup Instructions
 
 1.  **Clone the repository:**
-    \`\`\`bash
+    ```bash
     git clone https://github.com/yourusername/stay-focus.git
     cd stay-focus
-    \`\`\`
+    ```
 
 2.  **Initialize a virtual environment:**
-    \`\`\`bash
+    ```bash
     # Windows
     python -m venv .venv
     .venv\Scripts\activate
@@ -68,12 +68,12 @@ stay_focus/
     # macOS/Linux
     python3 -m venv .venv
     source .venv/bin/activate
-    \`\`\`
+    ```
 
 3.  **Install dependencies:**
-    \`\`\`bash
+    ```bash
     pip install -r requirements.txt
-    \`\`\`
+    ```
 
 ---
 
@@ -81,9 +81,9 @@ stay_focus/
 
 Execute the main script to initialize the tracking system:
 
-\`\`\`bash
+```bash
 python main.py
-\`\`\`
+```
 
 * The system will display the video feed with the overlaid telemetry UI.
 * To safely terminate the application and close all associated browser drivers, press **'q'** while the video window is in focus.
@@ -92,12 +92,12 @@ python main.py
 
 To modify the URL triggered upon distraction detection, update the `launch_browser` function in `main.py`:
 
-\`\`\`python
+```python
 def launch_browser():
     # ...
     driver.get("https://careers.mcdonalds.com.sg/") # Modify this target
     # ...
-\`\`\`
+```
 
 ---
 
